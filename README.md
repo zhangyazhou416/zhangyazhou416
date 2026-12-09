@@ -2,40 +2,51 @@
   ============================================================
   GitHub Profile README · 个人主页
   ------------------------------------------------------------
-  这个仓库的 README.md 会直接渲染在 GitHub 个人主页上。
   仓库名必须与用户名一致：zhangyazhou416/zhangyazhou416，
-  且仓库需为 Public（公开）。
+  且仓库需为 Public（公开），README.md 才会显示在个人主页。
 
-  需要替换的地方都标了 TODO：
-    1. 顶部名字 / 职位 / 一句话简介
-    2. 「关于我」四条信息
-    3. 技术栈徽章（按实际技术栈增删）
-    4. 「精选项目」表格（取消注释后填写）
-    5. 联系方式（邮箱 / 博客 / 社交账号）
+  内容已按以下来源填写：
+    · GitHub:   https://github.com/zhangyazhou416
+    · 个人网站: https://zhangyazhou.top
+  如需调整：改技术栈徽章、精选项目、联系方式即可。
   ============================================================
 -->
 
-<h1 align="center">Hi there 👋 I'm zhangyazhou416</h1>
-<!-- TODO: 把上面的 zhangyazhou416 换成你想展示的名字 -->
+<h1 align="center">你好，我是张亚州 👋</h1>
 
-<h3 align="center">后端工程师 · Backend Engineer</h3>
-<!-- TODO: 换成你的身份，例如「全栈开发者 · Full-stack Developer」 -->
+<h3 align="center">射电天文工程师 · Radio Astronomy Engineer</h3>
 
 <p align="center">
-  <em>写代码，也写点关于代码的东西。</em><br>
-  <sub>Building things on the web, one commit at a time.</sub>
+  <sub>中国科学院新疆天文台 · Xinjiang Astronomical Observatory, CAS</sub>
+</p>
+
+<p align="center">
+  <em>把海量脉冲星观测数据，处理成可以直接做科学的成果。</em><br>
+  <sub>Turning massive pulsar observations into science-ready products.</sub>
+</p>
+
+<p align="center">
+  <a href="https://zhangyazhou.top"><img src="https://img.shields.io/badge/个人主页-zhangyazhou.top-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white" alt="Homepage" /></a>
+  <a href="https://orcid.org/0000-0001-6046-2950"><img src="https://img.shields.io/badge/ORCID-0000--0001--6046--2950-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <a href="https://github.com/zhangyazhou416"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 ---
 
 ## 关于我 / About Me
 
-- 🔭 目前在做 **一个还在成形的项目** · *Currently building something in progress*
-- 🌱 正在学习 **分布式系统与云原生** · *Learning distributed systems &amp; cloud native*
-- 💬 可以问我 **后端开发 / 系统设计 / 工程效率** · *Ask me about backend, system design &amp; dev productivity*
-- ⚡ 小爱好 **跑步、摄影、折腾工具链** · *Fun fact: running, photography &amp; tinkering with my toolchain*
+- 🔭 目前研究 **超宽带脉冲星数据处理流水线**：基带相干消色散、高并行度处理、射频干扰（RFI）识别与消除 · *Ultra-wideband pulsar data processing pipelines*
+- 🛠️ 主要工作 **UWLPIPE / PSRDP / URANUS / OS-PFB**，服务南山 25 m 与奇台 110 m（QTT）射电望远镜 · *Pipelines & channelization for the Nanshan 25 m and QiTai 110 m telescopes*
+- 🌱 正在探索 **深度学习在 RFI 识别中的应用** · *Exploring deep learning for RFI identification*
+- 🎓 新疆天文台 **天文技术与方法博士**，现为中级工程师 · *Ph.D. in astronomical techniques & methods, now an engineer at XAO*
 
-<!-- TODO: 按实际情况替换上面四条 -->
+---
+
+## 研究方向 / Research Interests
+
+- **脉冲星数据处理 · Pulsar data processing** — 基带相干消色散、并行处理与计时数据产品
+- **超宽带接收与数字后端 · UWB receivers & digital backends** — 过采样多相滤波器组（OS-PFB）信道化
+- **射频干扰抑制 · RFI mitigation** — 识别与消除，含深度学习方法
 
 ---
 
@@ -44,31 +55,27 @@
 **语言 · Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 
-**后端与数据库 · Backend &amp; Database**
+**科学计算与数据 · Scientific Computing**
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
+![Astropy](https://img.shields.io/badge/Astropy-FF0B00?style=flat-square&logo=astropy&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 
-**工具与运维 · Tools &amp; DevOps**
+**工具与平台 · Tools &amp; Platforms**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Gitee](https://img.shields.io/badge/Gitee-C71D23?style=flat-square&logo=gitee&logoColor=white)
 
-<!-- TODO: 不用的删掉、要用的按同样格式补充 -->
+<!-- TODO: 按实际使用增删上面的徽章 -->
 
 ---
 
@@ -89,27 +96,31 @@
 
 ---
 
-<!--
 ## 精选项目 / Featured Projects
 
-| 项目 | 简介 | 技术栈 |
+| 项目 | 简介 | 语言 |
 | --- | --- | --- |
-| [project-a](https://github.com/zhangyazhou416/project-a) | 一句话说明这个项目解决什么问题 | Python · FastAPI · PostgreSQL |
-| [project-b](https://github.com/zhangyazhou416/project-b) | 一句话说明这个项目解决什么问题 | Go · Redis |
+| [**psrmcp**](https://github.com/zhangyazhou416/psrmcp) | 封装 dspsr / psrchive / tempo2 / psrcat / PINT 的脉冲星 MCP Server · *Pulsar MCP server* | Python |
+| [**coachpal**](https://github.com/zhangyazhou416/coachpal) | 练伴 · AI 健身教练 · *AI fitness coach* | Python |
+| [**sigproc**](https://github.com/zhangyazhou416/sigproc) | SIGPROC 脉冲星信号处理程序的重构版 · *Refactored pulsar signal processing* | C |
+| [**tempo**](https://github.com/zhangyazhou416/tempo) | 经典 TEMPO 脉冲星计时软件的现代 C11 重构 · *Modern C11 rewrite of TEMPO* | C |
+| [**pgplot**](https://github.com/zhangyazhou416/pgplot) | PGPLOT 绘图子程序库的纯 C11 重写 · *Pure C11 rewrite of PGPLOT* | C |
 
-TODO: 取消注释并替换为真实项目；没有就保持注释状态。
--->
+<p align="right"><sub>更多见 <a href="https://github.com/zhangyazhou416?tab=repositories">全部仓库</a></sub></p>
+
+---
 
 ## 联系我 / Connect
 
 <p align="left">
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://zhangyazhou.top"><img src="https://img.shields.io/badge/Website-zhangyazhou.top-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://github.com/zhangyazhou416"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://example.com"><img src="https://img.shields.io/badge/Blog-FF5722?style=flat-square&logo=rss&logoColor=white" alt="Blog" /></a>
-  <a href="https://www.linkedin.com/in/your-id"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://gitlab.com/zhangyazhou416"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab" /></a>
+  <a href="https://gitee.com/zhangyazhou416"><img src="https://img.shields.io/badge/Gitee-C71D23?style=flat-square&logo=gitee&logoColor=white" alt="Gitee" /></a>
+  <a href="https://orcid.org/0000-0001-6046-2950"><img src="https://img.shields.io/badge/ORCID-0000--0001--6046--2950-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <a href="https://www.zhihu.com/people/zhangyazhou416"><img src="https://img.shields.io/badge/知乎-0084FF?style=flat-square&logo=zhihu&logoColor=white" alt="知乎" /></a>
+  <a href="https://space.bilibili.com/99076000"><img src="https://img.shields.io/badge/Bilibili-FB7299?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili" /></a>
 </p>
-
-<!-- TODO: 替换邮箱、博客地址、LinkedIn；不需要的平台整行删掉 -->
 
 ---
 
@@ -118,5 +129,5 @@ TODO: 取消注释并替换为真实项目；没有就保持注释状态。
 </p>
 
 <p align="center">
-  <sub>感谢你的到访 · Thanks for visiting ⭐️</sub>
+  <sub>感谢到访 · Thanks for visiting ⭐️</sub>
 </p>
