@@ -12,7 +12,7 @@
   ============================================================
 -->
 
-<h1 align="center">你好，我是张亚州 👋</h1>
+<h1 align="center">Hello, I'm Yazhou Zhang 👋</h1>
 
 <h3 align="center">射电天文工程师 · Radio Astronomy Engineer</h3>
 
@@ -37,6 +37,7 @@
 
 - 🔭 目前研究 **超宽带脉冲星数据处理流水线**：基带相干消色散、高并行度处理、射频干扰（RFI）识别与消除 · *Ultra-wideband pulsar data processing pipelines*
 - 🛠️ 主要工作 **UWLPIPE / PSRDP / URANUS / OS-PFB**，服务南山 25 m 与奇台 110 m（QTT）射电望远镜 · *Pipelines & channelization for the Nanshan 25 m and QiTai 110 m telescopes*
+- 🧰 开源工具 **PHASOTRON / PHASAR / EURY**：DSPSR / PSRCHIVE 生态的现代重构与宽带脉冲星计时 · *Open-source tools: modern rewrites of the DSPSR / PSRCHIVE stack & wideband timing*
 - 🌱 正在探索 **深度学习在 RFI 识别中的应用** · *Exploring deep learning for RFI identification*
 - 🎓 新疆天文台 **天文技术与方法博士**，现为中级工程师 · *Ph.D. in astronomical techniques & methods, now an engineer at XAO*
 
@@ -57,8 +58,6 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 **科学计算与数据 · Scientific Computing**
 
@@ -72,6 +71,8 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
 ![Gitee](https://img.shields.io/badge/Gitee-C71D23?style=flat-square&logo=gitee&logoColor=white)
 
@@ -100,11 +101,14 @@
 
 | 项目 | 简介 | 语言 |
 | --- | --- | --- |
+| [**phasotron**](https://github.com/zhangyazhou416/phasotron) | 原始基带/电压数据 → 折叠脉冲星档案的现代 C++17 DSP 引擎，DSPSR 的精简重构 · *Modern C++17 DSP engine, streamlined DSPSR rewrite* | C++ |
+| [**phasar**](https://github.com/zhangyazhou416/phasar) | PSRCHIVE 的现代 C++17 重构：折叠脉冲星档案处理库与统一 CLI 工具集 · *Modern C++17 folded-archive processing library & CLI* | C++ |
+| [**eury**](https://github.com/zhangyazhou416/eury) | 宽带脉冲星计时 Python 包：从频率分辨的积分脉冲轮廓同时测量 TOA 与 DM · *Wideband timing: simultaneous TOA / DM from frequency-resolved profiles* | Python |
 | [**psrmcp**](https://github.com/zhangyazhou416/psrmcp) | 封装 dspsr / psrchive / tempo2 / psrcat / PINT 的脉冲星 MCP Server · *Pulsar MCP server* | Python |
 | [**coachpal**](https://github.com/zhangyazhou416/coachpal) | 练伴 · AI 健身教练 · *AI fitness coach* | Python |
-| [**sigproc**](https://github.com/zhangyazhou416/sigproc) | SIGPROC 脉冲星信号处理程序的重构版 · *Refactored pulsar signal processing* | C |
-| [**tempo**](https://github.com/zhangyazhou416/tempo) | 经典 TEMPO 脉冲星计时软件的现代 C11 重构 · *Modern C11 rewrite of TEMPO* | C |
-| [**pgplot**](https://github.com/zhangyazhou416/pgplot) | PGPLOT 绘图子程序库的纯 C11 重写 · *Pure C11 rewrite of PGPLOT* | C |
+| [**sigproc**](https://github.com/astronomy-software-hub/sigproc) | SIGPROC 脉冲星信号处理程序的重构版 · *Refactored pulsar signal processing* | C |
+| [**tempo**](https://github.com/astronomy-software-hub/tempo) | 经典 TEMPO 脉冲星计时软件的现代 C11 重构 · *Modern C11 rewrite of TEMPO* | C |
+| [**pgplot**](https://github.com/astronomy-software-hub/pgplot) | PGPLOT 绘图子程序库的纯 C11 重写 · *Pure C11 rewrite of PGPLOT* | C |
 
 <p align="right"><sub>更多见 <a href="https://github.com/zhangyazhou416?tab=repositories">全部仓库</a></sub></p>
 
